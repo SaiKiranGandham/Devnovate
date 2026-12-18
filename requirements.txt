@@ -1,0 +1,4 @@
+flask>=3.0
+python-dotenv>=1.0
+hindsight-client>=0.4
+pytest>=8.0
